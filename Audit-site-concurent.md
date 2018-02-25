@@ -10,4 +10,13 @@ On peut noter plusieurs problèmes qui ralentissent le chargement initial de la 
 
       ![edde](https://user-images.githubusercontent.com/25850815/36644213-2bdd678e-1a57-11e8-8f2d-ce43e40b10aa.png)
 
-2.'frfrff
+2. Compresser et minifier fichiers Js et Css  permanentait de gagner des octets et donc du temp de chargement.
+
+3. Le fond d’écran texturé gris met 0,5 secondes à charger, c’est beaucoup trop, il faut donc envisager une compréssion de l’image ou un fond uni.
+
+4. La police d’écriture  « GoogleFonts » met 0,5 secondes seconde à charger, il y as plusieurs solution à envisager, comme une police de remplacement le temps que la page se charge, ou une police chargé via la feuille de style
+
+5. La favicon représentant le site dans l’onglet doit être plus légere, elle ne doit idéalement pas dépasser les 10ko, or celle du site fait 17ko. 
+
+6. Créer un sprite CSS pour la dixaine d’image/icones du site ce qui nous permettrait de gagner quelques octets mais surtout autant de requête http inutile au chargement de chaque image.
+  
