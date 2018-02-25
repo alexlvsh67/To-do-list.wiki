@@ -3,3 +3,7 @@ Bienvenue sur le Guide d'utilisation qui servira à montrer et expliquer les fon
 Voici la page d'acceuil :
 
 ![page acceuil Todo list](https://user-images.githubusercontent.com/25850815/36641952-6ef4bed8-1a38-11e8-8b90-d3cffbb7e6e1.png)
+
+Une fois les taches rentrés dans la Todo list comme montré dans l'exemple ci dessus, on as la possibilités de n'afficher que les taches actives :
+
+![Tache active Todo list](https://user-images.githubusercontent.com/25850815/36641994-4ff78384-1a39-11e8-9c81-2edc4b290936.png)
