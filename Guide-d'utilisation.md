@@ -5,7 +5,7 @@ Bienvenue sur le _Guide d'utilisation_ qui servira à montrer et expliquer les f
 ![page acceuil Todo list](https://user-images.githubusercontent.com/25850815/36641952-6ef4bed8-1a38-11e8-8b90-d3cffbb7e6e1.png)
 
 
-Une fois les taches rentrés dans la Todo list comme montré dans l'exemple ci dessus, on as la possibilités de n'afficher que les taches actives ou complétée.
+Une fois les taches rentrés dans la Todo list, on as la possibilités de n'afficher que les taches actives ou complétée.
 
 **Voici la page des taches actives :**
 
