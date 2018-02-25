@@ -2,6 +2,9 @@
 
 **Affichage initial de la page :**
 
+***
+
+
 On peut noter plusieurs problèmes qui ralentissent le chargement initial de la page.
 
 1. La pub ralentit beaucoup l’affichage du site, il serait préférable de la charger de façon asynchrone ou bien d'intégrer les balise <script> de la pub après le body pour que son affichage ait lieu après la Todo List.
