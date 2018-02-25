@@ -2,4 +2,4 @@ Bienvenue sur le Guide d'utilisation qui servira à montrer et expliquer les fon
 
 Voici la page d'acceuil :
 
-![Page d'accueil Todo list](C:\Users\alex\Desktop\mode d'emploi 1)
+![page d'accueil Todo list](https://user-images.githubusercontent.com/25850815/36641711-af26c4aa-1a34-11e8-9b90-3da0fe3619eb.png)
