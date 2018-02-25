@@ -56,3 +56,8 @@ Je conseille d’harmoniser au maximum les couleurs du site afin de simplifier l
 4. La page utilise Jquery 1.9.1 qui est une ancienne version, on devrait envisager de se mettre à niveau  car il y as de nombreux ajouts de correctifs de bugs et de sécurité.
 
 5. Il y as plus de 15 fois l’utilisation du mot clé « !important » dans la feuille de style, ç’est trop, il suffirait de modifier quelques regles CSS. 
+
+
+***
+
+**Conclusion**
