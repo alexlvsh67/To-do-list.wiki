@@ -5,4 +5,3 @@
 [Guide-d'utilisation](https://github.com/alexlvsh67/To-do-list/wiki/Guide-d'utilisation)
 
 ## **documentation technique**
-[tr](https://github.com/alexlvsh67/To-do-list/wiki/test)
