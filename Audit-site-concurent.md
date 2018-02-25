@@ -19,4 +19,7 @@ On peut noter plusieurs problèmes qui ralentissent le chargement initial de la 
 5. La favicon représentant le site dans l’onglet doit être plus légere, elle ne doit idéalement pas dépasser les 10ko, or celle du site fait 17ko. 
 
 6. Créer un sprite CSS pour la dixaine d’image/icones du site ce qui nous permettrait de gagner quelques octets mais surtout autant de requête http inutile au chargement de chaque image.
+
+Exemple de spite : ![sprite css](https://user-images.githubusercontent.com/25850815/36644400-296e13d8-1a5a-11e8-809d-b99681073207.png)
+7.
   
