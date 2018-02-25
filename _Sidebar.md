@@ -8,7 +8,6 @@
 [Audit de notre application](https://github.com/alexlvsh67/To-do-list/wiki/Audit-de-notre-application)
 
 [Audit site concurent](https://github.com/alexlvsh67/To-do-list/wiki/Audit-site-concurent)
-http://todolistme.net/
 
 ## **Documentation technique**
 [app.js](https://github.com/alexlvsh67/To-do-list/wiki/app.js)
