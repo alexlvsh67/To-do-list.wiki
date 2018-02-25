@@ -41,3 +41,11 @@ Je conseille d’harmoniser au maximum les couleurs du site afin de simplifier l
 1. Le site n’est pas sécurisé, il contient pourtant un formulaire ou on doit rentrer adresse e-mail et mot de passe, envisager de passer en HTTPS , image ci joint :
 
    ![https](https://user-images.githubusercontent.com/25850815/36644398-255f13e6-1a5a-11e8-9bde-f68ad3eafd6f.png)
+
+2. La langue de la page n’est pas défini, on devrait rajouter un attribut « lang » ce qui permattrait au liseuse d’écran de prendre correctement en charge le site.
+
+3. Les images ne possèdent pas d’attribut « alt », ce qui pénalise le référencement SEO
+
+4. La page utilise Jquery 1.9.1 qui est une ancienne version, on devrait envisager de se mettre à niveau  car il y as de nombreux ajouts de correctifs de bugs et de sécurité.
+
+5. Il y as plus de 15 fois l’utilisation du mot clé « !important » dans la feuille de style, ç’est trop, il suffirait de modifier quelques regles CSS. 
