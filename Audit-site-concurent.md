@@ -8,7 +8,7 @@ On peut noter plusieurs problèmes qui ralentissent le chargement initial de la 
 
    Ci joint, l’affichage de la pub  qui se charge avant les catégories de liste :
 
-      ![edde](https://user-images.githubusercontent.com/25850815/36644213-2bdd678e-1a57-11e8-8f2d-ce43e40b10aa.png)
+   ![](https://user-images.githubusercontent.com/25850815/36644213-2bdd678e-1a57-11e8-8f2d-ce43e40b10aa.png)
 
 2. Compresser et minifier fichiers Js et Css  permanentait de gagner des octets et donc du temp de chargement.
 
@@ -22,10 +22,15 @@ On peut noter plusieurs problèmes qui ralentissent le chargement initial de la 
 
    Exemple de spite :    
     
-        ![sprite css](https://user-images.githubusercontent.com/25850815/36644400-296e13d8-1a5a-11e8-809d-b99681073207.png)
+      ![sprite css](https://user-images.githubusercontent.com/25850815/36644400-296e13d8-1a5a-11e8-809d-b99681073207.png)
 
 7. Il à été défini 53 couleurs, et 24 d’entre elles ne sont utilisées qu’une seule fois (certaines peuvent être très proches, exemple : #FF0000 et #FE0000). 
-        Je conseille d’harmoniser au maximum les couleurs du site afin de           
-        simplifier le CSS mais aussi d’éviter des incohérences dans la charte   
-        graphique.
-  
+Je conseille d’harmoniser au maximum les couleurs du site afin de simplifier le CSS mais aussi d’éviter des incohérences dans la charte graphique.
+
+   Toutes ces couleurs ne sont utilisés qu’une seule fois : 
+
+   ![couleur](https://user-images.githubusercontent.com/25850815/36644403-2fa1efe0-1a5a-11e8-801e-c9df80151ae5.png)
+        
+8. Il y as une utilisation importante de Jquery Ui qui ralentit l’affichage initial, notament avec des requêtes serveurs. On peut se demander si les fonctionnalités qu’offre le plugin dans cette situation ne pourrait pas se faire avec css et javascript.
+
+9. Il y as quelques commentaires dans le body, ce sont autant de ligne de code chargé inutilement  
