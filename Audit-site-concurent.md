@@ -14,7 +14,13 @@ On peut noter plusieurs problèmes qui ralentissent le chargement initial de la 
 
    ![](https://user-images.githubusercontent.com/25850815/36644213-2bdd678e-1a57-11e8-8f2d-ce43e40b10aa.png)
 
-2. Compresser et minifier fichiers Js et Css  permanentait de gagner des octets et donc du temp de chargement.
+2. 24 des requêtes ne définissent pas de politique de cache avec Apache
+
+   Les en-têtes Expires sont indispensables pour une politique de cache efficace, et vont grandement impacter le temps de 
+   chargement des pages lors des prochaines visites.
+
+   VIl faut donc définir une date d'expiration pour chaque ressource : tant que la date n'est pas dépassée, l'utilisateur 
+   stocke et utilise la ressource en cache.
 
 3. Le fond d’écran texturé gris met 0,5 secondes à charger, c’est beaucoup trop, il faut donc envisager une compréssion de l’image ou un fond uni.
 
@@ -39,7 +45,7 @@ Je conseille d’harmoniser au maximum les couleurs du site afin de simplifier l
 
 9. Il y as quelques commentaires dans le body, ce sont autant de ligne de code chargé inutilement
 
-
+10. Compresser et minifier fichiers Js et Css  permanentait de gagner des octets et donc du temp de chargement.
 ***
 
 
