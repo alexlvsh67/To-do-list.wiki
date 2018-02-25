@@ -62,6 +62,6 @@ Je conseille d’harmoniser au maximum les couleurs du site afin de simplifier l
 
 **Conclusion :**
 
-Apres avoir utilisé plusieurs applications pour tester la performance de ce site, tous s'accorde à dire que la performance générale est plutôt moyenne, cela se traduit par une certaine lenteur d'affichage de l'application web à l'utilisateur.
+Apres avoir utilisé plusieurs applications pour tester la performance de ce site, tous s'accorde à dire que la performance générale est plutôt moyenne, cela se traduit par une certaine lenteur d'affichage de la page à l'utilisateur.
 
 Cependant cette application Todo comporte de nombreuses fonctionnalités utiles dont on pourrait s'inspirer.
