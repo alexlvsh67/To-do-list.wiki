@@ -3,7 +3,7 @@
 
 Ce wiki détaillera le projet à l'aide des documents ci joint : 
 
-    1. Un usage non technique : Mode d'emploi
+    1. Un usage non technique : Guide d'utilisation
 
     2. Une documentation technique à l'usage des développeurs  
 
