@@ -11,12 +11,13 @@ On peut modifier une tache déja rentré dans la liste en double cliquant dessus
 ![mofification d'une tache Todo list](https://user-images.githubusercontent.com/25850815/36642487-3406717e-1a40-11e8-8513-9652b52c67e4.png)
 
 
-On as la possibilités de n'afficher que celles actives ou complétée.
+On as la possibilités de n'afficher que celles actives...
 
 **Page des tâches actives :**
 
 ![Tâches active Todo list](https://user-images.githubusercontent.com/25850815/36641994-4ff78384-1a39-11e8-9c81-2edc4b290936.png)
 
+... ou bien n'aficher que celles qui sont complétée.
 
 **Page des tâches complétée :**
 
