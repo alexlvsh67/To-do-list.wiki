@@ -8,4 +8,4 @@ On peut noter plusieurs problèmes qui ralentissent le chargement initial de la 
 
    Ci joint, l’affichage de la pub  qui se charge avant les catégories de liste :
 
-   ![edde](https://user-images.githubusercontent.com/25850815/36644213-2bdd678e-1a57-11e8-8f2d-ce43e40b10aa.png)
+      ![edde](https://user-images.githubusercontent.com/25850815/36644213-2bdd678e-1a57-11e8-8f2d-ce43e40b10aa.png)
