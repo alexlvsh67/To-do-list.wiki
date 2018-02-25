@@ -2,9 +2,6 @@
 
 
 Ce wiki détaillera le projet à l'aide des documents ci joint : 
-
-    1. Un usage non technique : Guide d'utilisation
-
-    2. Un ensembles d'audits de performances
-
-    3. Une documentation technique à l'usage des développeurs 
+Un usage non technique : Guide d'utilisation
+Un ensembles d'audits de performances
+Une documentation technique à l'usage des développeurs 
