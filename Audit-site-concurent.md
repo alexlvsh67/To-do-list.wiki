@@ -22,7 +22,7 @@ On peut noter plusieurs problèmes qui ralentissent le chargement initial de la 
 
    Exemple de spite :    
     
-![sprite css](https://user-images.githubusercontent.com/25850815/36644400-296e13d8-1a5a-11e8-809d-b99681073207.png)
+        ![sprite css](https://user-images.githubusercontent.com/25850815/36644400-296e13d8-1a5a-11e8-809d-b99681073207.png)
 
 7. Il à été défini 53 couleurs, et 24 d’entre elles ne sont utilisées qu’une seule fois (certaines peuvent être très proches, exemple : #FF0000 et #FE0000). 
         Je conseille d’harmoniser au maximum les couleurs du site afin de           
