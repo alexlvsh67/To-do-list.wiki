@@ -33,4 +33,11 @@ Je conseille d’harmoniser au maximum les couleurs du site afin de simplifier l
         
 8. Il y as une utilisation importante de Jquery Ui qui ralentit l’affichage initial, notament avec des requêtes serveurs. On peut se demander si les fonctionnalités qu’offre le plugin dans cette situation ne pourrait pas se faire avec css et javascript.
 
-9. Il y as quelques commentaires dans le body, ce sont autant de ligne de code chargé inutilement  
+9. Il y as quelques commentaires dans le body, ce sont autant de ligne de code chargé inutilement
+
+
+**Bonne pratique :**  
+
+1. Le site n’est pas sécurisé, il contient pourtant un formulaire ou on doit rentrer adresse e-mail et mot de passe, envisager de passer en HTTPS , image ci joint :
+
+   ![https](https://user-images.githubusercontent.com/25850815/36644398-255f13e6-1a5a-11e8-9bde-f68ad3eafd6f.png)
