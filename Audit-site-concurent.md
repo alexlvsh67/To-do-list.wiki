@@ -1,6 +1,6 @@
 ### Audit de performance du site [http://todolistme.net/](http://todolistme.net/)
 
-**Affichage initial de la page :**
+** # 1 Affichage initial de la page :**
 
 On peut noter plusieurs problèmes qui ralentissent le chargement initial de la page.
 
