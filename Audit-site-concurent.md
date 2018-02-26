@@ -24,7 +24,7 @@ On peut noter plusieurs problèmes qui ralentissent le chargement initial de la 
    Les en-têtes Expires sont indispensables pour une politique de cache efficace, et vont grandement impacter le temps de 
    chargement des pages lors des prochaines visites.
 
-   VIl faut donc définir une date d'expiration pour chaque ressource : tant que la date n'est pas dépassée, l'utilisateur 
+   Il faut donc définir une date d'expiration pour chaque ressource : tant que la date n'est pas dépassée, l'utilisateur 
    stocke et utilise la ressource en cache.
 
 3. **Accélerer le chargement du background**
