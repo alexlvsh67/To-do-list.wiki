@@ -1,3 +1,4 @@
 ## Performance
 
-La note de performance de notre site est situé entre 90 et 98 sur 100, ce qui en fait un résultat exellent.
+[Performace Todo list](https://user-images.githubusercontent.com/25850815/36794824-b69fac14-1ca1-11e8-9aa6-b8c8a50f0770.png)
+
