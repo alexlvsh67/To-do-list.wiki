@@ -11,10 +11,12 @@ La performance générale du site est situé entre 90 et 100%, la première pein
 
 Notre application Todo bien gère parfaitement l'affichage sur différentes supports tels que:
 
-moniteur pc:
+
 
 tablette:
+
 ![Format tablette](https://user-images.githubusercontent.com/25850815/36981633-fb16a236-208d-11e8-8949-9e51f749ee8e.png)
 
 smartphone:
+
 ![format smartphone](https://user-images.githubusercontent.com/25850815/36981652-02cfff4a-208e-11e8-9bb8-544f587fbcb4.png)
