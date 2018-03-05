@@ -2,7 +2,7 @@
 
 ***
 
-Pour commencer l'utilisateur arrive sur la page d’accueil qui lui permettra d'insérer une première tçache dans la Todo -list
+Pour commencer l'utilisateur arrive sur la page d’accueil qui lui permettra d'insérer une première tache dans la Todo -list
 
 **Page d'acceuil :**
 
