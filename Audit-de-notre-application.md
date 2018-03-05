@@ -13,7 +13,7 @@ Notre application Todo bien gère parfaitement l'affichage sur différentes supp
 
 Grand écran:
 
-![grand ecran](https://user-images.githubusercontent.com/25850815/36982203-93fb0f54-208f-11e8-86f8-005f5914f124.png)
+![grand ecran](https://user-images.githubusercontent.com/25850815/36982334-ed3cfb90-208f-11e8-9898-8899693d2288.png)
 
 tablette:
 
