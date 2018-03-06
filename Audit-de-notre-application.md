@@ -104,7 +104,7 @@ Exemple : `Header always set X-FRAME-OPTIONS "DENY"`
 
 # Bonne pratique
 
-### 1.Aucune favicon n'est définie
+### 1. Aucune favicon n'est définie
 
 Nous n'avons pas défini de favicon sur cette page. Nous devrions en mettre une en place dans la balise head, comme indiqué ci-dessous :
 
