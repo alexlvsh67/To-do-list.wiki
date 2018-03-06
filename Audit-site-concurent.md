@@ -1,12 +1,11 @@
-### Audit de performance du site [http://todolistme.net/](http://todolistme.net/)
+# Audit de performance du site [http://todolistme.net/](http://todolistme.net/)
 
 
 ***
 
+### Performance :
 
-## Affichage initial de la page :
-
-On peut noter plusieurs problèmes qui ralentissent le chargement initial de la page.
+![](https://user-images.githubusercontent.com/25850815/37038577-77e02888-2155-11e8-8024-f04a5c60bb9d.png)
 
 1. **Priorisé l'affichage du contenu qui intéresse l'utilisateur**
 
