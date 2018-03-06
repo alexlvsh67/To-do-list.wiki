@@ -108,8 +108,7 @@ Exemple : `Header always set X-FRAME-OPTIONS "DENY"`
 
 Nous n'avons pas défini de favicon sur cette page. Nous devrions en mettre une en place dans la balise head, comme indiqué ci-dessous :
 
-`<link rel="icon" type="image/png" href="/path/favicon.png" />
-<!--[if IE]><link rel="shortcut icon" type="image/x-icon" href="/path/favicon.ico" /><![endif]-->`
+`<link rel="icon" type="image/png" href="/path/favicon.png" />`
 
 ***
 
