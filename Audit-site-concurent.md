@@ -48,7 +48,7 @@
 
    Exemple de sprite :    
     
-      ![sprite css](https://user-images.githubusercontent.com/25850815/36644400-296e13d8-1a5a-11e8-809d-b99681073207.png)
+   ![sprite css](https://user-images.githubusercontent.com/25850815/36644400-296e13d8-1a5a-11e8-809d-b99681073207.png)
 
 ### 7. Harmoniser les couleurs
 
@@ -67,7 +67,7 @@
 
 ### 9. Comprésser, minifier
 
-    Compresser et minifier fichiers Js et Css  permanentait de gagner des octets et donc du temp de chargement.
+   Compresser et minifier fichiers Js et Css  permanentait de gagner des octets et donc du temps de chargement.
 ***
 
 
