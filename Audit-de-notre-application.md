@@ -112,7 +112,7 @@ Nous n'avons pas défini de favicon sur cette page. Nous devrions en mettre une 
 
 ***
 
-# Design Responsive
+# Responsive design
 
 Notre application Todo bien gère parfaitement l'affichage sur différentes supports tels que:
 
