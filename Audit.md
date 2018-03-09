@@ -8,11 +8,12 @@ Cependant il y as de nombreuses fonctionnalités à rajouter, qui si elles sont 
 
 **Voici les fonctionnalités qu'on devrait implémenter à notre application :** 
 
-1. Créer des catégories de listes ex: Mariage, déménagement ...
-2. Imprimer la liste directement avec une petite icone.
-3. Création d'un compte utilisateur avec sauvegarde de la liste en base de donnée.
-4. Partager la liste sur les réseaux sociaux principaux
-5. Amener un bandeau publicitaire pour l'aspect économique du site
+* Créer des catégories de listes ex: Mariage, déménagement ...
+* Imprimer la liste directement depuis un bouton.
+* Création d'un compte utilisateur avec sauvegarde de la liste en base de donnée.
+* Partager la liste sur les réseaux sociaux principaux.
+* Amener un bandeau publicitaire pour l'aspect économique du site.
+* Créer une application mobile.
 
 ### Bonne pratique
 
