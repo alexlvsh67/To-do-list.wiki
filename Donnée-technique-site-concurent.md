@@ -100,6 +100,12 @@
 
 ***
 
+## Responsive design
+
+   Le site n'est pas responsive, il dispose cependant d'une application mobile.
+
+***
+
 ## Conclusion :
 
 Apres avoir utilisé plusieurs applications pour tester la performance de ce site, tous s'accorde à dire que la performance générale est plutôt moyenne, cela se traduit par une certaine lenteur d'affichage de la page à l'utilisateur.
