@@ -5,7 +5,7 @@
 [Guide-d'utilisation](https://github.com/alexlvsh67/To-do-list/wiki/Guide-d'utilisation)
 
 ## **Audits**
-[Audit de notre application](https://github.com/alexlvsh67/To-do-list/wiki/Audit-de-notre-application)
+[Donnée technique de notre application](https://github.com/alexlvsh67/To-do-list/wiki/Donn%C3%A9e-technique-de-notre-application)
 
 [Audit site concurent](https://github.com/alexlvsh67/To-do-list/wiki/Audit-site-concurent)
 
