@@ -2,7 +2,7 @@
 
 ### Performance
 
-**Notre application Toto-list passe haut la main les test de performances avec son affichage en 1/2 secondes** contre 3 secondes pour le site concurrents.
+Notre application Toto-list passe haut la main les test de performances avec son affichage en 1/2 secondes contre 3 secondes pour le site concurrents.
 
 Cependant il y as de nombreuses fonctionnalités à rajouter, qui si elles sont bien pensé ne rallongerait que de peu le temps de chargement mais améliorerait l'expérience utilisateur. 
 
