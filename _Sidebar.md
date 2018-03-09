@@ -7,7 +7,7 @@
 ## **Audit**
 [Donnée technique de notre application](https://github.com/alexlvsh67/To-do-list/wiki/Donn%C3%A9e-technique-de-notre-application)
 
-[Donnée technique site concurent](https://github.com/alexlvsh67/To-do-list/wiki/Donn%C3%A9e-technique-site-concurent)
+[Audits site concurent](https://github.com/alexlvsh67/To-do-list/wiki/Audit-site-concurent)
 
 [Audit](https://github.com/alexlvsh67/To-do-list/wiki/Audit)
 
