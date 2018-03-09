@@ -9,6 +9,4 @@
 
 [Audits site concurent](https://github.com/alexlvsh67/To-do-list/wiki/Audit-site-concurent)
 
-[Audit](https://github.com/alexlvsh67/To-do-list/wiki/Audit)
-
 ## **Documentation technique**
