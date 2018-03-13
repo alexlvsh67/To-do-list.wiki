@@ -38,3 +38,18 @@ Pour commencer l'utilisateur devra se rentre sur https://p8.chaletcaviar.ovh/
 ![](https://user-images.githubusercontent.com/25850815/37359939-2e336ff2-26ef-11e8-95e3-47b53b72b893.png)
 
 7. La mofification s'éffectue en double-cliquant sur une tâche, on peut alors l'éditer
+
+
+***
+
+**Enfin on as la possibilités de n'afficher que la page des tâches en cours...**
+
+![](https://user-images.githubusercontent.com/25850815/37360327-3054500c-26f0-11e8-9420-bec59f660d83.png)
+
+**Ou la page des tâches complétées**
+
+![](https://user-images.githubusercontent.com/25850815/37360330-324ee70a-26f0-11e8-82de-a88ee2e298f0.png)
+
+
+***
+
