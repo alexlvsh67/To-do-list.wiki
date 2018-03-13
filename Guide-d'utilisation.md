@@ -8,8 +8,9 @@ Arrive sur l'application, il pourra tout de suite rentrer une première tache da
 
 **Page d'acceuil :**
 
-![page acceuil Todo list](https://user-images.githubusercontent.com/25850815/36641952-6ef4bed8-1a38-11e8-8b90-d3cffbb7e6e1.png)
+![](https://user-images.githubusercontent.com/25850815/37358192-b6c46308-26ea-11e8-85b6-3e6591b34ed3.png)
 
+1. Cliquer sur l'icone pour rentrer la tâche OU appuyer sur entrée
 
 ***
 
