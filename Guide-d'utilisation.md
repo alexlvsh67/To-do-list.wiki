@@ -1,4 +1,4 @@
-### Bienvenue sur le _Guide d'utilisation_ qui servira à montrer et expliquer les fonctionnalités de l'application Todo List
+### Bienvenue sur le _Guide d'utilisation_ qui sert à montrer et expliquer les fonctionnalités de l'application Todo List
 
 ***
 
