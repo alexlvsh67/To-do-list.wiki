@@ -39,4 +39,4 @@ Pour commencer l'utilisateur devra se rentre sur https://p8.chaletcaviar.ovh/
 
 ![](https://user-images.githubusercontent.com/25850815/37359939-2e336ff2-26ef-11e8-95e3-47b53b72b893.png)
 
-7. La mofification s'éffectue en double-cliquant sur une tâche, on peut alor l'éditer
+7. La mofification s'éffectue en double-cliquant sur une tâche, on peut alors l'éditer
