@@ -2,8 +2,6 @@
 
 ***
 
-**Page d'acceuil :**
-
 Pour commencer l'utilisateur devra se rentre sur https://p8.chaletcaviar.ovh/
 
 **On peut de suite rentrer une première tache dans la Todo -list**
