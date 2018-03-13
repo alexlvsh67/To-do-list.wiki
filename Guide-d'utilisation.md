@@ -1,12 +1,12 @@
-### Bienvenue sur le _Guide d'utilisation_ qui sert à montrer et expliquer les fonctionnalités de l'application Todo List
+### Bienvenue sur le _Guide d'utilisation_ de l'application Todo List
 
 ***
 
+**Page d'acceuil :**
+
 Pour commencer l'utilisateur devra se rentre sur https://p8.chaletcaviar.ovh/
 
-Arrive sur l'application, il pourra tout de suite rentrer une première tache dans la Todo -list
-
-**Page d'acceuil :**
+On peut de suite rentrer une première tache dans la Todo -list
 
 ![](https://user-images.githubusercontent.com/25850815/37358192-b6c46308-26ea-11e8-85b6-3e6591b34ed3.png)
 
@@ -14,7 +14,13 @@ Arrive sur l'application, il pourra tout de suite rentrer une première tache da
 
 ***
 
-On peut modifier une tache déja rentré dans la liste en double cliquant dessus:
+On peut cocher les tâches qu'on as réalisée 
+
+![](https://user-images.githubusercontent.com/25850815/37358548-a73a8ab0-26eb-11e8-93a3-b61a1a848010.png)
+
+2. Tâches coché, donc réalisé
+3. Tâches en cours, pas encore réalisé
+3. Nombre total de tâches encore en cours
 
 **Modification d'une tâche:**
 
