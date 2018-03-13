@@ -2,7 +2,16 @@
 
 ***
 
+**Il est important de savoir que l'application fonctionne à l'aide d'un cookie pour**
+**sauvegarder votre Todo-list sur le long terme, il est donc important de ne pas supprimer**
+**ce cookie si vous souhaitez pouvoir consulter votre liste de tâche!**
+
+
+***
+
 Pour commencer l'utilisateur devra se rentre sur https://p8.chaletcaviar.ovh/
+
+
 
 **On peut de suite rentrer une première tache dans la Todo -list**
 
