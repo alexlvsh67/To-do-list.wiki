@@ -135,11 +135,9 @@ smartphone:
 
 ### Performance
 
-Notre application Toto-list passe haut la main les test de performances avec son affichage en 1/2 secondes contre 3 secondes pour le site concurrents.
+Notre application Toto-list passe haut la main les test de performances avec son affichage en 1/2 secondes contre 3 secondes pour le site concurrents, cependant en s'inspirant du du site concurents, il y as de nombreuses fonctionnalités que l'on pourrait rajouter.
 
-Cependant en s'inspirant des fonctionalités du site concurents, il y as de nombreuses fonctionnalités à rajouter.
-
-Fonctionnalités qui si elles sont bien pensé ne rallongerait que de peu le chargement, mais améliorerait l'expérience utilisateur.
+Ces fonctionnalités si elles sont bien pensé ne rallongerait que de peu le chargement, mais améliorerait l'expérience utilisateur.
 
 **Voici les fonctionnalités qu'on devrait implémenter à notre application :**
 
