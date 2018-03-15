@@ -26,11 +26,18 @@ Elle doit s'écrire _addItem_
 
 La méthode anciennement utilisé pour générer un id:
 
-`var newId = "";`
-`var charset = "0123456789";
+ `var newId = "", charset = "0123456789";`
 
         for (var i = 0; i < 6; i++) {
      		newId += charset.charAt(Math.floor(Math.random() * charset.length));
 		}`
 
+* De un, cette façon de faire utilise 3-4 lignes la ou on pourrait n'en n'utiliser qu'une seule.
 
+* De deux l'ID retourné ne sera pas unique puisqu'il utilise une même série de chiffre dans lequel on pioche aléatoirement.
+
+**On peut utiliser à la place:** `id = new Date().getTime();`
+
+La valeur renvoyée par la méthode getTime() est le nombre de millièmes de secondes entre le 1 janvier 1970 à 00:00:00 UTC et la date indiquée. Ça en fait donc un ID unique.
+
+**Erreur n°3: conflit éventuel entre deux IDs identiques**, **store.js ligne 78**
