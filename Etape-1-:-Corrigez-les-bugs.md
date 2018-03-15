@@ -40,4 +40,29 @@ La méthode anciennement utilisé pour générer un id:
 
 La valeur renvoyée par la méthode getTime() est le nombre de millièmes de secondes entre le 1 janvier 1970 à 00:00:00 UTC et la date indiquée. Ça en fait donc un ID unique.
 
+
+***
+
 **Erreur n°3: conflit éventuel entre deux IDs identiques**, **store.js ligne 78**
+
+Ancien code:
+
+           `var items;
+
+		self.model.read(function(data) {
+			items = data;
+		});
+
+		items.forEach(function(item) {
+			if (item.id === id) {
+				console.log("Element with ID: " + id + " has been removed.");
+			}
+		});`
+
+On peut voir qu'il y as:
+
+* Une variable item dont sa seule finalité sera d'être utilisé dans la boucle forEach à suivre
+
+* Cette même boucle forEach qui mène à un console.log(), qui n'a rien à faire dans une version finale du code.
+
+Ça rend donc ces lignes de codes inutiles et gourmandes en temps de chargements de l'application.
