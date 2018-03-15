@@ -15,8 +15,9 @@ Il y a également des améliorations à faire, même s'il ne s'agit pas de bugs 
 
 `Controller.prototype.adddItem = function (title) {`
 
-La méthode est mal écrite et donc non reconnu dans la suite du code ou elle est bien écrite.
-Elle doit s'écrire _addItem_
+Le nom de la méthode comporte une faute, plus tard quand addItem bien ortographié sera appelé, la console nous indiquera que cette méthode n'existe pas.
+
+Bien ortographié elle doit s'écrire _addItem_ .
 
 
 ***
