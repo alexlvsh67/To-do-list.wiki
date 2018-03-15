@@ -1,0 +1,36 @@
+**Il y a deux bugs dans le code et c'est votre mission de les trouver ! Voici quelques indices:**
+
+* Le premier est une faute de frappe.
+* Le deuxième introduit un conflit éventuel entre deux IDs identiques.
+
+Vous allez chercher ces bugs dans le code, un peu comme dans "Où est Charlie". Une fois les bugs trouvés, corrigez-les ! Ils empêchent le code de marcher correctement (pour l'instant ce n'est même pas possible d'ajouter des tâches à la liste à cause de ces bugs).
+
+Il y a également des améliorations à faire, même s'il ne s'agit pas de bugs proprement dit. Essayez de trouver où vous pouvez optimiser des boucles et vérifiez s'il y a des fonctions qui affichent des informations dans la console de déboggage  qui ne sont pas nécessaires.
+
+
+***
+
+
+**Erreur n°1: faute de frappe**, **controller.js ligne 96**
+
+`Controller.prototype.adddItem = function (title) {`
+
+La méthode est mal écrite et donc non reconnu dans la suite du code ou elle est bien écrite.
+Elle doit s'écrire _addItem_
+
+
+***
+
+
+**Erreur n°2: conflit éventuel entre deux IDs identiques**, **store.js ligne 78**
+
+La méthode anciennement utilisé pour générer un id:
+
+`var newId = "";`
+`var charset = "0123456789";
+
+        for (var i = 0; i < 6; i++) {
+     		newId += charset.charAt(Math.floor(Math.random() * charset.length));
+		}`
+
+
