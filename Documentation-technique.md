@@ -21,7 +21,7 @@ Serveur web:
 
 * Apache
 
-Librairie d'essais unitaires
+Librairie de tests unitaires
 
 * Jasmine.js.
 
@@ -77,6 +77,7 @@ Le site est accessible en https
    L'application est basé sur une architecture M.V.C (Modèle-vue-contrôleur)
 
 ![](https://user-images.githubusercontent.com/25850815/37489140-fc9b63d8-2896-11e8-966b-8f18133ae86a.png)
+
 
 
 ***
