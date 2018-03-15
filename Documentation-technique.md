@@ -48,9 +48,9 @@ Pour plus de sécurité le site est accessible en https
 
 ## Architecture de l'application
 
-   L'application ets basé sur une architecture M.V.C (Modèle-vue-contrôleur)
+   L'application est basé sur une architecture M.V.C (Modèle-vue-contrôleur)
 
-![](https://user-images.githubusercontent.com/25850815/37488115-e5905c14-2893-11e8-98b6-b4f0e6f6973f.png)
+![](https://user-images.githubusercontent.com/25850815/37489140-fc9b63d8-2896-11e8-966b-8f18133ae86a.png)
 
 ## Améliorations:
 
