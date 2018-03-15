@@ -3,8 +3,8 @@
 ***
 
 **Il est important de savoir que l'application fonctionne à l'aide d'un cookie pour**
-**sauvegarder votre Todo-list sur le long terme, il est donc important de ne pas supprimer**
-**ce cookie si vous souhaitez pouvoir consulter votre liste de tâche!**
+**sauvegarder votre Todo-list, il est donc important de ne pas supprimer**
+**ce cookie si l'on souhaite pouvoir consulter la Todo-list sur le long terme!**
 
 
 ***
