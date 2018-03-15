@@ -67,7 +67,7 @@ L'application est compatible avec tout les navigateurs récent.
 
 ## Sécurité:   
 
-Pour plus de sécurité le site est accessible en https                         
+Le site est accessible en https                         
 
 
 ***
