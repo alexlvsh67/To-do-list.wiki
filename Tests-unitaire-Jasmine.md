@@ -1,6 +1,10 @@
-Logiciels utilisé:
+**Logiciels utilisé:**
 
 * Jasmine 2.9.1
+
+
+***
+
 
 Ci joint la page de tests de Jasmine, qui confirme que 30 des tests sont réussi et qu'il n'y as aucun échecs.
 
