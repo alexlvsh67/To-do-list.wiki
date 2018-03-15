@@ -1,4 +1,12 @@
-Récapitulatif des 9 test éffectués:
+Logiciels utilisé:
+
+* Jasmine 2.9.1
+
+Ci joint la page de tests de Jasmine, qui confirme que 30 des tests sont réussi et qu'il n'y as aucun échecs.
+
+![](https://user-images.githubusercontent.com/25850815/37475633-71b96d0a-2873-11e8-9344-71c7414c56e7.png)
+
+Sur ces 30 tests, 9 ont été effectués par mes soins, les voici :
 
 - ligne 61 : Test la vue, doit afficher la todo
 - ligne 94 : Test la vue, doit montrer les entrées active
