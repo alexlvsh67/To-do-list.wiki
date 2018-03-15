@@ -5,10 +5,15 @@
 
 ***
 
-
 Ci joint la page de tests de Jasmine, qui confirme que 30 des tests sont réussi et qu'il n'y as aucun échecs.
 
 ![](https://user-images.githubusercontent.com/25850815/37475633-71b96d0a-2873-11e8-9344-71c7414c56e7.png)
+
+
+***
+
+
+Les tests complet ici : [ControllerSpec.js](https://github.com/alexlvsh67/To-do-list/blob/master/test/ControllerSpec.js)
 
 Sur ces 30 tests, 9 ont été effectués par mes soins, les voici :
 
