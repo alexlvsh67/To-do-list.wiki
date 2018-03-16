@@ -44,7 +44,7 @@ La valeur renvoyée par la méthode getTime() est le nombre de millièmes de sec
 
 ***
 
-**Erreur n°3: conflit éventuel entre deux IDs identiques**, **store.js ligne 78**
+**Erreur n°3: Variable et boucle inutile**, **controller.js ligne 161**
 
 Ancien code:
 
