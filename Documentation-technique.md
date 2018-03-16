@@ -78,6 +78,9 @@ Le site est accessible en https
 
 ![](https://user-images.githubusercontent.com/25850815/37489140-fc9b63d8-2896-11e8-966b-8f18133ae86a.png)
 
+[synthétisation de l'architecture du code](https://github.com/alexlvsh67/To-do-list/blob/master/Recap%20du%20code%202.pdf)
+
+
 
 
 ***
